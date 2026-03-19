@@ -1,0 +1,21 @@
+site_id,site_name,region,vendor,latitude,longitude
+JKT001,Site_JKT001,Jakarta Pusat,Ericsson,-6.275276,107.070429
+JKT002,Site_JKT002,Jakarta Selatan,Huawei,-6.060804,106.859195
+JKT003,Site_JKT003,Jakarta Utara,Nokia,-6.406389,106.593597
+JKT004,Site_JKT004,Jakarta Barat,Ericsson,-6.46515,107.019706
+JKT005,Site_JKT005,Jakarta Timur,Huawei,-6.139331,106.924844
+JKT006,Site_JKT006,Bekasi,Nokia,-6.487649,107.081946
+JKT007,Site_JKT007,Tangerang,Ericsson,-6.000534,106.627403
+JKT008,Site_JKT008,Depok,Huawei,-6.390905,106.610043
+JKT009,Site_JKT009,Jakarta Pusat,Nokia,-6.317455,106.814854
+JKT010,Site_JKT010,Jakarta Selatan,Ericsson,-6.240833,106.674737
+JKT011,Site_JKT011,Jakarta Utara,Huawei,-6.132888,106.583696
+JKT012,Site_JKT012,Jakarta Barat,Nokia,-6.324713,106.719817
+JKT013,Site_JKT013,Jakarta Timur,Ericsson,-6.226358,106.971106
+JKT014,Site_JKT014,Bekasi,Huawei,-6.380196,106.808541
+JKT015,Site_JKT015,Tangerang,Nokia,-6.144551,106.52787
+JKT016,Site_JKT016,Depok,Ericsson,-6.135473,106.602314
+JKT017,Site_JKT017,Jakarta Pusat,Huawei,-6.460969,107.069331
+JKT018,Site_JKT018,Jakarta Selatan,Nokia,-5.920621,106.985038
+JKT019,Site_JKT019,Jakarta Utara,Ericsson,-6.317232,106.558603
+JKT020,Site_JKT020,Jakarta Barat,Huawei,-6.08946,106.764091

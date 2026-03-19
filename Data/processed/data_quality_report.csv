@@ -1,0 +1,5 @@
+check,count,action
+Duplicate rows,0,Dropped
+Invalid technology,0,Dropped
+Missing cell_name/datetime,0,Dropped
+Missing KPI values,1362941,Fill with median per cell
